@@ -1,10 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta
+      name="description"
+      content="Circl - Log in to your account and browse the latest posts, share your own and connect with other users."
+    />
+    <title>Log in</title>
     <link rel="stylesheet" href="./css/style.css" />
+    <script src="./header.js" type="module"></script>
   </head>
-  <body></body>
+  <body class="m-0 flex min-h-screen flex-col">
+    <header>
+      <nav class="bg-primary">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex h-16 items-center justify-between">
+            <h2 class="font-heading text-4xl font-bold text-white uppercase">
+              Circl
+            </h2>
+            <div class="hidden space-x-4 md:flex">
+              <a
+                href="./feed/index.html"
+                class="hover:text-accent font-heading text-2xl font-medium text-white"
+                >Feed</a
+              >
+              <a
+                href="./profile/index.html"
+                class="hover:text-accent font-heading text-2xl font-medium text-white"
+                >Profile</a
+              >
+            </div>
+            <button
+              id="mobile-menu"
+              class="cursor-pointer items-center text-3xl text-white md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+          <div id="nav-menu" class="hidden space-y-1 px-2 pt-2 pb-3">
+            <a
+              href="./feed/index.html"
+              class="hover:text-accent font-heading block px-3 py-2 text-white"
+              >Feed</a
+            >
+            <a
+              href="./profile/index.html"
+              class="hover:text-accent font-heading block px-3 py-2 text-white"
+              >Profile</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="bg-background flex flex-1">
+      <div class="flex w-full">
+        <div
+          class="from-primary to-accent -mt-1 hidden w-1/2 flex-col bg-linear-to-b md:flex"
+        >
+          <h2 class="font-heading text-text mx-auto mt-25 text-3xl font-bold">
+            Connecting people
+          </h2>
+          <div class="relative mx-auto my-8 flex h-90 w-90">
+            <div
+              class="item-center border-primary absolute top-0 left-0 h-60 w-60 rounded-full border-2 bg-transparent"
+            ></div>
+            <div
+              class="item-center border-primary absolute top-0 right-0 h-60 w-60 rounded-full border-2 bg-transparent"
+            ></div>
+            <div
+              class="item-center border-primary absolute right-15 bottom-0 h-60 w-60 rounded-full border-2 bg-transparent"
+            ></div>
+          </div>
+        </div>
+        <div class="flex w-1/2 items-center justify-center">
+          <h1>Log in</h1>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-footer">
+      <div class="mx-auto flex max-w-7xl gap-3 px-4 py-2 sm:px-6 lg:px-8">
+        <a href="#" class="font-body text-text text-xs">About</a>
+        <a href="#" class="font-body text-text text-xs">Support</a>
+        <a href="#" class="font-body text-text text-xs">Terms</a>
+      </div>
+    </footer>
+  </body>
 </html>
