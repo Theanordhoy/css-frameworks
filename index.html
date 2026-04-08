@@ -13,7 +13,7 @@
   </head>
   <body class="m-0 flex min-h-screen flex-col">
     <header>
-      <nav class="bg-primary">
+      <nav class="bg-primary relative">
         <div class="mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex h-16 items-center justify-between">
             <h2 class="font-heading text-4xl font-bold text-white uppercase">
@@ -38,7 +38,10 @@
               ☰
             </button>
           </div>
-          <div id="nav-menu" class="hidden space-y-1 px-2 pt-2 pb-3">
+          <div
+            id="nav-menu"
+            class="bg-primary absolute top-full left-0 hidden w-full space-y-1 px-2 pt-2 pb-3"
+          >
             <a
               href="./feed/index.html"
               class="hover:text-accent font-heading block px-3 py-2 text-white"
@@ -58,10 +61,12 @@
         <div
           class="from-primary to-accent -mt-1 hidden w-1/2 flex-col bg-linear-to-b md:flex"
         >
-          <h2 class="font-heading text-text mx-auto mt-25 text-3xl font-bold">
-            Connecting people
-          </h2>
-          <div class="relative mx-auto my-8 flex h-90 w-90">
+          <div class="relative mx-auto my-auto flex h-90 w-90">
+            <h2
+              class="font-heading text-secondary z-10 mx-auto my-auto text-3xl font-bold"
+            >
+              Connecting people
+            </h2>
             <div
               class="item-center border-primary absolute top-0 left-0 h-60 w-60 rounded-full border-2 bg-transparent"
             ></div>
@@ -73,8 +78,50 @@
             ></div>
           </div>
         </div>
-        <div class="flex w-1/2 items-center justify-center">
-          <h1>Log in</h1>
+        <div class="flex w-full items-center justify-center md:w-1/2">
+          <div
+            class="flex w-3/4 flex-col items-center gap-3 rounded bg-white px-10 py-15 shadow-lg lg:w-3/5"
+          >
+            <h1 class="text-text font-heading mb-5 text-3xl">Log in</h1>
+            <form
+              action="./profile/index.html"
+              class="flex w-full flex-col gap-4"
+            >
+              <div class="flex w-full flex-col gap-1">
+                <label for="email" class="text-text font-bodytext-base"
+                  >Email:</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:outline-1"
+                  required
+                />
+              </div>
+              <div class="flex w-full flex-col gap-1">
+                <label for="password" class="text-text font-bodytext-base"
+                  >Password:</label
+                >
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Enter your password"
+                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:outline-1"
+                  minlength="8"
+                  required
+                />
+              </div>
+              <button
+                type="submit"
+                class="bg-primary font-body w-full rounded p-2 text-lg font-medium text-white"
+              >
+                Log in
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </main>
