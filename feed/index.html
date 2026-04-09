@@ -13,17 +13,18 @@
       crossorigin="anonymous"
     ></script>
     <link rel="stylesheet" href="../css/style.css" />
-    <script src="../header.js" type="module"></script>
+    <script src="../js/header.js" type="module"></script>
+    <script src="../js/sort-options.js" type="module"></script>
   </head>
   <body class="flex min-h-screen flex-col">
     <header>
       <nav class="bg-primary relative">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex h-16 items-center justify-between">
             <h2 class="font-heading text-4xl font-bold text-white uppercase">
               Circl
             </h2>
-            <div class="hidden space-x-4 md:flex">
+            <div class="hidden items-center space-x-4 md:flex">
               <a
                 href="./index.html"
                 class="hover:text-accent font-heading text-2xl font-medium text-white"
@@ -36,7 +37,7 @@
               >
               <a
                 href="../index.html"
-                class="hover:text-accent text-2xl text-white"
+                class="hover:text-accent text-lg text-white"
                 ><i class="fa-solid fa-arrow-right-from-bracket"></i
               ></a>
             </div>
@@ -70,7 +71,113 @@
         </div>
       </nav>
     </header>
-    <main class="bg-background flex-1"></main>
+    <main class="bg-background flex-1">
+      <h1 class="text-text font-heading mt-6 text-center text-3xl">Feed</h1>
+      <div
+        class="border-border mx-auto my-6 max-w-md space-y-4 rounded border bg-white p-4 shadow"
+      >
+        <div class="flex items-center gap-3">
+          <img
+            src="../images/reading-avatar.jpg"
+            alt="Avatar of user"
+            class="border-primary h-8 w-8 rounded-full border"
+          />
+          <p class="font-body font-semibold">Jane Doe</p>
+        </div>
+        <textarea
+          class="focus:outline-primary font-body border-border w-full rounded border p-3 text-sm"
+          placeholder="Share your thoughts..."
+        ></textarea>
+        <div
+          class="font-body text-text border-border flex flex-col items-center justify-center rounded border-2 border-dashed p-6"
+        >
+          <p class="text-sm">Add an image</p>
+          <p class="text-xs">Click or drag an drop to upload</p>
+        </div>
+        <button
+          class="from-primary to-accent bg-primary font-body text-md w-full cursor-pointer rounded p-2 font-medium text-white hover:bg-linear-to-r"
+        >
+          Publish
+        </button>
+      </div>
+      <div class="my-4 flex items-center justify-between">
+        <form
+          class="from-primary to-accent ml-5 rounded bg-linear-to-r p-1 md:w-80"
+        >
+          <div class="bg-background flex rounded px-4 py-1">
+            <label for="search" class="sr-only">Search for posts:</label>
+            <input
+              type="search"
+              id="search"
+              name="search"
+              placeholder="Search for posts..."
+              class="font-body text-text w-40 flex-1 bg-transparent text-sm outline-none md:w-80"
+            />
+            <button type="submit" class="text-text cursor-pointer">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </form>
+        <div class="font-body relative text-left">
+          <button
+            id="sortOptionsButton"
+            class="border-border hover:bg-primary mr-5 flex w-23 items-center justify-between rounded border bg-white px-4 py-2 text-sm shadow hover:text-white md:w-40"
+          >
+            Sort<i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div
+            id="sortOptions"
+            class="border-border absolute hidden w-23 rounded border bg-white shadow md:w-40"
+          >
+            <ul class="py-1 text-xs">
+              <li
+                class="hover:bg-primary cursor-pointer px-4 py-2 hover:text-white"
+              >
+                Newest
+              </li>
+              <li
+                class="hover:bg-primary cursor-pointer px-4 py-2 hover:text-white"
+              >
+                Oldest
+              </li>
+              <li
+                class="hover:bg-primary cursor-pointer px-4 py-2 hover:text-white"
+              >
+                Popular
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <section>
+        <div class="bg-secondary mx-5 rounded p-4 shadow-lg">
+          <div class="flex flex-col gap-4 rounded bg-white pt-4">
+            <div class="flex items-center gap-2 pl-2">
+              <img
+                src="../images/reading-avatar.jpg"
+                alt="Avatar of user"
+                class="border-primary h-6 rounded-full border"
+              />
+              <h3 class="font-body text-text text-base font-medium">
+                Jane Doe
+              </h3>
+            </div>
+            <p class="font-body text-text pl-2 text-base">
+              I just finished reading The Nightingale. Do you have any
+              recommendations for what I should read next?
+            </p>
+            <img
+              src="../images/reading.jpg"
+              alt="A girl reading a book on a couch"
+            />
+          </div>
+          <div>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-regular fa-comment"></i>
+          </div>
+        </div>
+      </section>
+    </main>
     <footer class="bg-footer">
       <div class="mx-auto flex max-w-7xl gap-3 px-4 py-2 sm:px-6 lg:px-8">
         <a href="#" class="font-body text-text text-xs">About</a>

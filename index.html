@@ -9,7 +9,7 @@
     />
     <title>Log in</title>
     <link rel="stylesheet" href="./css/style.css" />
-    <script src="./header.js" type="module"></script>
+    <script src="./js/header.js" type="module"></script>
   </head>
   <body class="m-0 flex min-h-screen flex-col">
     <header>
@@ -80,7 +80,7 @@
         </div>
         <div class="flex w-full items-center justify-center md:w-1/2">
           <div
-            class="flex w-3/4 flex-col items-center gap-3 rounded bg-white px-10 py-15 shadow-lg lg:w-3/5"
+            class="border-border flex w-3/4 flex-col items-center gap-3 rounded border bg-white px-10 py-15 shadow-lg lg:w-3/5"
           >
             <h1 class="text-text font-heading mb-5 text-3xl">Log in</h1>
             <form
@@ -88,9 +88,7 @@
               class="flex w-full flex-col gap-4"
             >
               <div class="flex w-full flex-col gap-1">
-                <label for="email" class="text-text font-bodytext-base"
-                  >Email:</label
-                >
+                <label for="email" class="sr-only">Email:</label>
                 <input
                   type="email"
                   id="email"
@@ -101,9 +99,7 @@
                 />
               </div>
               <div class="flex w-full flex-col gap-1">
-                <label for="password" class="text-text font-bodytext-base"
-                  >Password:</label
-                >
+                <label for="password" class="sr-only">Password:</label>
                 <input
                   type="password"
                   id="password"
@@ -116,7 +112,7 @@
               </div>
               <button
                 type="submit"
-                class="bg-primary font-body w-full rounded p-2 text-lg font-medium text-white"
+                class="bg-primary from-primary to-accent font-body w-full cursor-pointer rounded p-2 text-lg font-medium text-white hover:bg-linear-to-r"
               >
                 Log in
               </button>
