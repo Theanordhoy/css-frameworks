@@ -56,33 +56,33 @@
         </div>
       </nav>
     </header>
-    <main class="bg-background flex flex-1">
+    <main class="from-primary to-accent flex flex-1 bg-linear-to-b">
       <div class="flex w-full">
-        <div
-          class="from-primary to-accent -mt-1 hidden w-1/2 flex-col bg-linear-to-b md:flex"
-        >
-          <div class="relative mx-auto my-auto flex h-90 w-90">
+        <div class="-mt-1 hidden w-1/2 flex-col md:flex">
+          <div
+            class="relative mx-auto my-auto flex h-90 w-90 lg:h-120 lg:w-120"
+          >
             <h2
-              class="font-heading text-secondary z-10 mx-auto my-auto text-3xl font-bold"
+              class="font-heading text-secondary z-10 mx-auto my-auto text-3xl font-bold lg:text-4xl"
             >
               Connecting people
             </h2>
             <div
-              class="item-center border-primary absolute top-0 left-0 h-60 w-60 rounded-full border-2 bg-transparent"
+              class="item-center border-primary absolute top-0 left-0 h-60 w-60 rounded-full border-2 bg-transparent lg:h-80 lg:w-80"
             ></div>
             <div
-              class="item-center border-primary absolute top-0 right-0 h-60 w-60 rounded-full border-2 bg-transparent"
+              class="item-center border-primary absolute top-0 right-0 h-60 w-60 rounded-full border-2 bg-transparent lg:h-80 lg:w-80"
             ></div>
             <div
-              class="item-center border-primary absolute right-15 bottom-0 h-60 w-60 rounded-full border-2 bg-transparent"
+              class="item-center border-primary absolute right-15 bottom-0 h-60 w-60 rounded-full border-2 bg-transparent lg:right-20 lg:h-80 lg:w-80"
             ></div>
           </div>
         </div>
         <div class="flex w-full items-center justify-center md:w-1/2">
           <div
-            class="border-border flex w-3/4 flex-col items-center gap-3 rounded border bg-white px-10 py-15 shadow-lg lg:w-3/5"
+            class="border-border mx-5 flex w-full max-w-lg flex-col items-center gap-3 rounded border bg-white px-10 py-15 shadow-xl"
           >
-            <h1 class="text-text font-heading mb-5 text-3xl">Log in</h1>
+            <h1 class="text-text font-heading mb-8 text-3xl">Log in</h1>
             <form
               action="./profile/index.html"
               class="flex w-full flex-col gap-4"
@@ -94,7 +94,7 @@
                   id="email"
                   name="email"
                   placeholder="Enter your email"
-                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:outline-1"
+                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:bg-white focus:outline-1"
                   required
                 />
               </div>
@@ -105,7 +105,7 @@
                   id="password"
                   name="password"
                   placeholder="Enter your password"
-                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:outline-1"
+                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:bg-white focus:outline-1"
                   minlength="8"
                   required
                 />
@@ -116,13 +116,23 @@
               >
                 Log in
               </button>
+              <p
+                class="font-body text-text hover:text-primary cursor-pointer text-end text-xs"
+              >
+                Forgot password?
+              </p>
+              <p
+                class="font-body text-text hover:text-primary -mt-3 cursor-pointer text-end text-xs"
+              >
+                Don't have an account?
+              </p>
             </form>
           </div>
         </div>
       </div>
     </main>
     <footer class="bg-footer">
-      <div class="mx-auto flex max-w-7xl gap-3 px-4 py-2 sm:px-6 lg:px-8">
+      <div class="mx-auto flex gap-3 px-4 py-2 sm:px-6 lg:px-8">
         <a href="#" class="font-body text-text text-xs">About</a>
         <a href="#" class="font-body text-text text-xs">Support</a>
         <a href="#" class="font-body text-text text-xs">Terms</a>
