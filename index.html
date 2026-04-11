@@ -30,7 +30,7 @@
     <script src="./js/header.js" type="module"></script>
   </head>
   <body class="m-0 flex min-h-screen flex-col">
-    <header>
+    <header class="sticky top-0 z-60">
       <nav class="bg-primary relative">
         <div class="mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex h-16 items-center justify-between">
@@ -127,6 +127,11 @@
                   minlength="8"
                   required
                 />
+                <p
+                  class="font-body text-text hover:text-primary mt-1 cursor-pointer text-end text-xs"
+                >
+                  Forgot password?
+                </p>
               </div>
               <button
                 type="submit"
@@ -135,12 +140,7 @@
                 Log in
               </button>
               <p
-                class="font-body text-text hover:text-primary cursor-pointer text-end text-xs"
-              >
-                Forgot password?
-              </p>
-              <p
-                class="font-body text-text hover:text-primary -mt-3 cursor-pointer text-end text-xs"
+                class="font-body text-text hover:text-primary -mt-2 cursor-pointer text-end text-xs"
               >
                 Don't have an account?
               </p>
