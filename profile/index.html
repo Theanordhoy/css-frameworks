@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Circl - See your profile, view your posts and followers."
+    />
+    <title>Profile</title>
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="../favicon_io-6/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../favicon_io-6/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="../favicon_io-6/favicon-16x16.png"
+    />
+    <link rel="manifest" href="../favicon_io-6/site.webmanifest" />
+    <script
+      src="https://kit.fontawesome.com/309152690f.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/header.js" type="module"></script>
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <header class="sticky top-0 z-60">
+      <nav class="bg-primary relative">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex h-16 items-center justify-between">
+            <h2 class="font-heading text-4xl font-bold text-white uppercase">
+              Circl
+            </h2>
+            <div class="hidden items-center space-x-4 md:flex">
+              <a
+                href="../feed/index.html"
+                class="hover:text-accent font-heading text-2xl font-medium text-white"
+                >Feed</a
+              >
+              <a
+                href="./index.html"
+                class="font-heading text-accent text-2xl font-bold"
+                >Profile</a
+              >
+              <a
+                href="../index.html"
+                class="hover:text-accent text-lg text-white"
+                ><i class="fa-solid fa-arrow-right-from-bracket"></i
+              ></a>
+            </div>
+            <button
+              id="mobile-menu"
+              class="cursor-pointer items-center text-3xl text-white md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+          <div
+            id="nav-menu"
+            class="bg-primary absolute top-full left-0 hidden w-full space-y-1 px-2 pt-2 pb-3"
+          >
+            <a
+              href="../feed/index.html"
+              class="hover:text-accent font-heading block px-3 py-2 text-white"
+              >Feed</a
+            >
+            <a
+              href="./index.html"
+              class="font-heading text-accent block px-3 py-2 font-bold"
+              >Profile</a
+            >
+            <a
+              href="../index.html"
+              class="hover:text-accent block px-3 py-2 text-white"
+              >Log out
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="from-primary to-accent flex-1 bg-linear-to-b px-5">
+      <div class="bg-background mx-auto my-5 grid max-w-2xl rounded shadow-2xl">
+        <div class="mx-5 my-5 flex items-center justify-between">
+          <div class="flex items-center gap-1.5 md:gap-3">
+            <img
+              src="../images/reading-avatar.jpg"
+              alt="Logged in users profile picture"
+              class="border-primary w-15 rounded-full border-2 md:w-20"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-heading -mb-1 text-lg md:text-xl">Jane Doe</h1>
+              <p class="font-body text-xs text-gray-500">@janedoe</p>
+            </div>
+          </div>
+          <div class="border-border flex rounded border bg-white shadow">
+            <div class="border-border w-16 border-r p-2 text-center md:w-25">
+              <span class="font-body text-primary font-bold md:text-lg"
+                >154</span
+              >
+              <p class="font-body text-text text-xs">Followers</p>
+            </div>
+            <div class="font-body w-16 rounded-r p-2 text-center md:w-25">
+              <span class="text-primary font-bold md:text-lg">133</span>
+              <p class="text-text text-xs">Following</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="text-text font-body border-border mx-5 mb-5 flex flex-col gap-2 rounded border bg-white p-3 text-sm shadow md:text-base"
+        >
+          <p>Hi and welcome to my profile!</p>
+          <p>
+            I'm a booklover with a never ending tbr shelf. The rule is when you
+            finish a book, you reward yourself by buying three new ones, am I
+            right? I also love hiking, traveling and the sun.<br />
+            Let's discuss great books, share travel tips and spread some love.
+          </p>
+        </div>
+        <div class="mx-auto mb-5 md:mx-5">
+          <button
+            class="from-primary to-accent bg-secondary font-body text-text border-primary w-35 cursor-pointer rounded border p-2 text-center text-xs font-medium hover:bg-linear-to-r hover:text-white md:text-sm"
+          >
+            <i class="fa-solid fa-user-plus mr-2"></i>Following
+          </button>
+          <button
+            class="from-primary to-accent bg-primary font-body w-35 cursor-pointer rounded p-2 text-center text-xs font-medium text-white hover:bg-linear-to-r md:text-sm"
+          >
+            <i class="fa-solid fa-message mr-2"></i>Message
+          </button>
+        </div>
+      </div>
+      <h2
+        class="font-heading mx-auto mt-8 mb-1 text-center text-lg font-medium text-white md:max-w-2xl md:text-left"
+      >
+        Recent Posts
+      </h2>
+      <div class="bg-secondary mx-auto mb-5 max-w-2xl rounded p-4 shadow-2xl">
+        <div class="flex flex-col gap-4 rounded bg-white pt-4">
+          <div class="flex items-center gap-2 px-2">
+            <img
+              src="../images/reading-avatar.jpg"
+              alt="Avatar of user"
+              class="border-primary h-6 rounded-full border"
+            />
+            <div>
+              <h3 class="font-body text-text text-lg font-medium">Jane Doe</h3>
+              <p class="font-body -mt-1 text-xs text-gray-500">@janedoe · 1h</p>
+            </div>
+          </div>
+          <p class="font-body text-text px-2 text-sm md:text-base">
+            I just finished reading The Nightingale. Do you have any
+            recommendations for what I should read next?
+          </p>
+          <img
+            src="../images/reading.jpg"
+            alt="A girl reading a book on a couch"
+          />
+        </div>
+        <div class="flex items-center gap-4 py-1">
+          <div>
+            <i class="fa-regular fa-heart"></i>
+            <span class="font-body text-text text-sm">25</span>
+          </div>
+          <div>
+            <i class="fa-regular fa-comment"></i>
+            <span class="font-body text-text text-sm">7</span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-secondary mx-auto my-5 mb-5 max-w-2xl rounded p-4 shadow-2xl"
+      >
+        <div class="flex flex-col gap-4 rounded bg-white pt-4">
+          <div class="flex items-center gap-2 px-2">
+            <img
+              src="../images/reading-avatar.jpg"
+              alt="Avatar of user"
+              class="border-primary h-6 rounded-full border"
+            />
+            <div>
+              <h3 class="font-body text-text text-lg font-medium">Jane Doe</h3>
+              <p class="font-body -mt-1 text-xs text-gray-500">@janedoe · 3d</p>
+            </div>
+          </div>
+          <p class="font-body text-text px-2 text-sm md:text-base">
+            I'm currently reading The Nightingale and I'm loving it! Has anyone
+            else read it?
+          </p>
+          <img
+            src="../images/book.jpg"
+            alt="An open book with a cup of coffee and a flower bouquet on the table"
+          />
+        </div>
+        <div class="flex items-center gap-4 py-1">
+          <div>
+            <i class="fa-regular fa-heart"></i>
+            <span class="font-body text-text text-sm">18</span>
+          </div>
+          <div>
+            <i class="fa-regular fa-comment"></i>
+            <span class="font-body text-text text-sm">6</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-footer">
+      <div class="mx-auto flex gap-3 px-4 py-2 sm:px-6 lg:px-8">
+        <a href="#" class="font-body text-text text-xs">About</a>
+        <a href="#" class="font-body text-text text-xs">Support</a>
+        <a href="#" class="font-body text-text text-xs">Terms</a>
+      </div>
+    </footer>
+  </body>
+</html>

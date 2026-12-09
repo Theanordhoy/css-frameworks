@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Circl - Log in to your account and browse the latest posts, share your own and connect with other users."
+    />
+    <title>Log in</title>
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./favicon_io-6/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon_io-6/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./favicon_io-6/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./favicon_io-6/site.webmanifest" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/header.js" type="module"></script>
+  </head>
+  <body class="m-0 flex min-h-screen flex-col">
+    <header class="sticky top-0 z-60">
+      <nav class="bg-primary relative">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex h-16 items-center justify-between">
+            <h2 class="font-heading text-4xl font-bold text-white uppercase">
+              Circl
+            </h2>
+            <div class="hidden space-x-4 md:flex">
+              <a
+                href="./feed/index.html"
+                class="hover:text-accent font-heading text-2xl font-medium text-white"
+                >Feed</a
+              >
+              <a
+                href="./profile/index.html"
+                class="hover:text-accent font-heading text-2xl font-medium text-white"
+                >Profile</a
+              >
+            </div>
+            <button
+              id="mobile-menu"
+              class="cursor-pointer items-center text-3xl text-white md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+          <div
+            id="nav-menu"
+            class="bg-primary absolute top-full left-0 hidden w-full space-y-1 px-2 pt-2 pb-3"
+          >
+            <a
+              href="./feed/index.html"
+              class="hover:text-accent font-heading block px-3 py-2 text-white"
+              >Feed</a
+            >
+            <a
+              href="./profile/index.html"
+              class="hover:text-accent font-heading block px-3 py-2 text-white"
+              >Profile</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="from-primary to-accent flex flex-1 bg-linear-to-b">
+      <div class="flex w-full">
+        <div class="-mt-1 hidden w-1/2 flex-col md:flex">
+          <div
+            class="relative mx-auto my-auto flex h-90 w-90 lg:h-120 lg:w-120"
+          >
+            <h2
+              class="font-heading text-secondary z-10 mx-auto my-auto text-3xl font-bold lg:text-4xl"
+            >
+              Connecting people
+            </h2>
+            <div
+              class="item-center border-primary absolute top-0 left-0 h-60 w-60 rounded-full border-2 bg-transparent lg:h-80 lg:w-80"
+            ></div>
+            <div
+              class="item-center border-primary absolute top-0 right-0 h-60 w-60 rounded-full border-2 bg-transparent lg:h-80 lg:w-80"
+            ></div>
+            <div
+              class="item-center border-primary absolute right-15 bottom-0 h-60 w-60 rounded-full border-2 bg-transparent lg:right-20 lg:h-80 lg:w-80"
+            ></div>
+          </div>
+        </div>
+        <div class="flex w-full items-center justify-center md:w-1/2">
+          <div
+            class="border-border mx-5 flex w-full max-w-lg flex-col items-center gap-3 rounded border bg-white px-10 py-15 shadow-xl"
+          >
+            <h1 class="text-text font-heading mb-8 text-3xl">Log in</h1>
+            <form
+              action="./profile/index.html"
+              class="flex w-full flex-col gap-4"
+            >
+              <div class="flex w-full flex-col gap-1">
+                <label for="email" class="sr-only">Email:</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:bg-white focus:outline-1"
+                  required
+                />
+              </div>
+              <div class="flex w-full flex-col gap-1">
+                <label for="password" class="sr-only">Password:</label>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Enter your password"
+                  class="bg-secondary border-form font-body text-text focus:outline-primary rounded border px-2 py-2.5 text-sm focus:bg-white focus:outline-1"
+                  minlength="8"
+                  required
+                />
+                <p
+                  class="font-body text-text hover:text-primary mt-1 cursor-pointer text-end text-xs"
+                >
+                  Forgot password?
+                </p>
+              </div>
+              <button
+                type="submit"
+                class="bg-primary from-primary to-accent font-body w-full cursor-pointer rounded p-2 text-lg font-medium text-white hover:bg-linear-to-r"
+              >
+                Log in
+              </button>
+              <p
+                class="font-body text-text hover:text-primary -mt-2 cursor-pointer text-end text-xs"
+              >
+                Don't have an account?
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-footer">
+      <div class="mx-auto flex gap-3 px-4 py-2 sm:px-6 lg:px-8">
+        <a href="#" class="font-body text-text text-xs">About</a>
+        <a href="#" class="font-body text-text text-xs">Support</a>
+        <a href="#" class="font-body text-text text-xs">Terms</a>
+      </div>
+    </footer>
+  </body>
+</html>

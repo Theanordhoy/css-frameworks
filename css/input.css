@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4c3fb1;
+  --color-secondary: #e6e4f5;
+  --color-text: #1f2937;
+  --color-background: #f7f7fb;
+  --color-border: #e4e7ec;
+  --color-accent: #e88bc0;
+  --color-footer: #efeffd;
+  --color-form: #b8b3e6;
+}
+
+@theme {
+  --font-heading: "Raleway", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+}

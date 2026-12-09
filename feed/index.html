@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Circl - Browse the latest posts, share your own and connect with other users."
+    />
+    <title>Feed</title>
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="../favicon_io-6/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../favicon_io-6/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="../favicon_io-6/favicon-16x16.png"
+    />
+    <link rel="manifest" href="../favicon_io-6/site.webmanifest" />
+    <script
+      src="https://kit.fontawesome.com/309152690f.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://kit.fontawesome.com/309152690f.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/header.js" type="module"></script>
+    <script src="../js/sort-options.js" type="module"></script>
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <header class="sticky top-0 z-60">
+      <nav class="bg-primary relative">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex h-16 items-center justify-between">
+            <h2 class="font-heading text-4xl font-bold text-white uppercase">
+              Circl
+            </h2>
+            <div class="hidden items-center space-x-4 md:flex">
+              <a
+                href="./index.html"
+                class="font-heading text-accent text-2xl font-bold"
+                >Feed</a
+              >
+              <a
+                href="../profile/index.html"
+                class="hover:text-accent font-heading text-2xl font-medium text-white"
+                >Profile</a
+              >
+              <a
+                href="../index.html"
+                class="hover:text-accent text-lg text-white"
+                ><i class="fa-solid fa-arrow-right-from-bracket"></i
+              ></a>
+            </div>
+            <button
+              id="mobile-menu"
+              class="cursor-pointer items-center text-3xl text-white md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+          <div
+            id="nav-menu"
+            class="bg-primary absolute top-full left-0 hidden w-full space-y-1 px-2 pt-2 pb-3"
+          >
+            <a
+              href="./index.html"
+              class="font-heading text-accent block px-3 py-2 font-bold"
+              >Feed</a
+            >
+            <a
+              href="../profile/index.html"
+              class="hover:text-accent font-heading block px-3 py-2 text-white"
+              >Profile</a
+            >
+            <a
+              href="../index.html"
+              class="hover:text-accent block px-3 py-2 text-white"
+              >Log out
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="bg-background flex-1">
+      <h1
+        class="text-text font-heading mt-6 text-center text-3xl md:mt-8 md:mb-3"
+      >
+        Feed
+      </h1>
+      <div class="mx-5 lg:grid lg:grid-cols-4 lg:gap-2 lg:p-2">
+        <form
+          class="border-border my-6 h-90 w-full max-w-xl space-y-4 justify-self-center rounded border bg-white p-4 shadow lg:col-start-4 lg:mt-18 2xl:mr-20"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              src="../images/reading-avatar.jpg"
+              alt="Avatar of user"
+              class="border-primary h-8 w-8 rounded-full border"
+            />
+            <p class="font-body font-semibold">Jane Doe</p>
+          </div>
+          <label for="postText" class="sr-only">Share your thoughts:</label>
+          <textarea
+            id="postText"
+            class="focus:outline-primary font-body border-border w-full resize-none rounded border p-3 text-sm"
+            placeholder="Share your thoughts..."
+            rows="4"
+          ></textarea>
+          <div
+            class="font-body text-text border-border flex flex-col items-center justify-center rounded border-2 border-dashed p-6"
+          >
+            <p class="text-sm">Add an image</p>
+            <p class="text-xs">Click or drag & drop to upload</p>
+          </div>
+          <button
+            type="submit"
+            class="from-primary to-accent bg-primary font-body text-md w-full cursor-pointer rounded p-2 font-medium text-white hover:bg-linear-to-r"
+          >
+            Publish
+          </button>
+        </form>
+        <section
+          class="max-w-xl justify-self-center lg:col-start-2 lg:col-end-4 lg:row-start-1"
+        >
+          <div class="my-4 flex items-center justify-between">
+            <form
+              class="from-primary to-accent rounded bg-linear-to-r p-1 shadow-lg md:w-80"
+            >
+              <div class="bg-background flex rounded px-4 py-1">
+                <label for="search" class="sr-only">Search for posts:</label>
+                <input
+                  type="search"
+                  id="search"
+                  name="search"
+                  placeholder="Search for posts..."
+                  class="font-body text-text w-40 flex-1 rounded bg-transparent text-sm outline-none focus:bg-white md:w-80"
+                />
+                <button type="submit" class="text-text cursor-pointer">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+              </div>
+            </form>
+            <div class="font-body relative text-left">
+              <button
+                id="sortOptionsButton"
+                class="border-border hover:bg-primary flex w-23 cursor-pointer items-center justify-between rounded border bg-white px-4 py-2 text-sm shadow hover:text-white md:w-40"
+              >
+                Sort<i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div
+                id="sortOptions"
+                class="border-border absolute hidden w-23 rounded border bg-white shadow md:w-40"
+              >
+                <ul class="py-1 text-xs">
+                  <li
+                    class="hover:bg-primary cursor-pointer px-4 py-2 hover:text-white"
+                  >
+                    Newest
+                  </li>
+                  <li
+                    class="hover:bg-primary cursor-pointer px-4 py-2 hover:text-white"
+                  >
+                    Oldest
+                  </li>
+                  <li
+                    class="hover:bg-primary cursor-pointer px-4 py-2 hover:text-white"
+                  >
+                    Popular
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/reading-avatar.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Jane Doe
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @janedoe · 1h
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                I just finished reading The Nightingale. Do you have any
+                recommendations for what I should read next?
+              </p>
+              <img
+                src="../images/reading.jpg"
+                alt="A girl reading a book on a couch"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">25</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">7</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/avatar-blonde-hair.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Alex Cooper
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @alexxx · 2h
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                I want to spend my summer in the Dolomites. Any recommendations
+                on the best trails to hike?
+              </p>
+              <img
+                src="../images/dolomites.jpg"
+                alt="Mountain landscape with a flowers in the foreground"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">32</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">15</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/foto-avatar.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Alice Johnson
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @alicej · 5h
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                Wedding season is here!! I have a few weekends available, so if
+                you're looking for a photographer, let me know!
+              </p>
+              <img
+                src="../images/wedding.jpg"
+                alt="A newlywed couple walking hand in hand among trees in the forest"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">28</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">4</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/reading-avatar.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Jane Doe
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @janedoe · 3d
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                I'm currently reading The Nightingale and I'm loving it! Has
+                anyone else read it?
+              </p>
+              <img
+                src="../images/book.jpg"
+                alt="An open book with a cup of coffee and a flower bouquet on the table"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">18</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">6</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/avatar-brown-hair.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Tom Harris
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @tomha · 5d
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                So happy with how my new sweater turned out! I'm gonna wear this
+                all the time.
+              </p>
+              <img
+                src="../images/knitted-sweater.jpg"
+                alt="A man wearing a knitted sweater looking out over a field"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">42</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">3</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/avatar-pink-top.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Christina Smith
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @chrizzy · 5d
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                Today I had my last session before the triathlon. I'm very
+                excited for the big day! Body feels great and I'm ready to give
+                it my all!
+              </p>
+              <img
+                src="../images/cycling.jpg"
+                alt="A girl cycling on a road surrounded by trees"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">25</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">7</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-secondary mb-5 rounded p-4 shadow-lg">
+            <div class="flex flex-col gap-4 rounded bg-white pt-4">
+              <div class="flex items-center gap-2 px-2">
+                <img
+                  src="../images/avatar-brown-hair.jpg"
+                  alt="Avatar of user"
+                  class="border-primary h-6 rounded-full border"
+                />
+                <div>
+                  <h3 class="font-body text-text text-lg font-medium">
+                    Tom Harris
+                  </h3>
+                  <p class="font-body -mt-1 text-xs text-gray-500">
+                    @tomha · 1w
+                  </p>
+                </div>
+              </div>
+              <p class="font-body text-text px-2 text-sm md:text-base">
+                Does anyone have any recommendations for which festivals to
+                attend this summer? I'm looking for something with good music
+                and a fun atmosphere.
+              </p>
+              <img
+                src="../images/concert.jpg"
+                alt="Outdoor concert with a crowd of people and a stage in the background"
+              />
+            </div>
+            <div class="flex items-center gap-4 py-1">
+              <div>
+                <i class="fa-regular fa-heart"></i>
+                <span class="font-body text-text text-sm">19</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comment"></i>
+                <span class="font-body text-text text-sm">4</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="bg-footer">
+      <div class="mx-auto flex gap-3 px-4 py-2 sm:px-6 lg:px-8">
+        <a href="#" class="font-body text-text text-xs">About</a>
+        <a href="#" class="font-body text-text text-xs">Support</a>
+        <a href="#" class="font-body text-text text-xs">Terms</a>
+      </div>
+    </footer>
+  </body>
+</html>
