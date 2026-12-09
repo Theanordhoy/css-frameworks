@@ -2,9 +2,15 @@
 
 Circl | Social Media Application
 
+![Circl login page](images/login-page.png)
+
 ## **Description**
 
 This project is a social media application, it is the course assignment for the CSS Frameworks course at Noroff. It is built with Tailwind CSS, HTML and a little bit of JS. The focus on this project was on the Tailwind CSS. So for now it does not have all the functionality a finished app would have.
+
+## **Live site**
+
+[View the Circl app on Vercel](https://css-frameworks-dun.vercel.app)
 
 ## **Features**
 
@@ -12,7 +18,7 @@ This project is a social media application, it is the course assignment for the 
 - **User profile** with profile image, username, bio, followers/following, follow and message button and a list of user posts.
 - **Feed of posts** with a search bar, sort posts option, create new post and list of posts.
 
-## **Technologies**
+## **Built with**
 
 - HTML
 
@@ -59,5 +65,3 @@ This project is licensed under the MIT License.
 ## **Contact**
 
 Thea Nordhøy Kristensen
-
-thea.n.k@hotmail.com
